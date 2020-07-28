@@ -1,6 +1,8 @@
-**Assalamualaikum Warahmatullahi Wabarakatuh**, pada kesempatan yang baik ini saya akan membuat sebuah dokumentasi mengenai pembuatan web app menggunakan angular + codeiginter 4 yang di dalamnya memuat operasi CRUD.
+**Assalamualaikum Warahmatullahi Wabarakatuh**
+***
+Pada kesempatan yang baik ini saya akan membuat sebuah dokumentasi mengenai pembuatan web app menggunakan angular + codeiginter 4 yang di dalamnya memuat operasi CRUD.
 
-disini saya akan membuatnya dengan tema todoApp. Halaman yang akan dibuat adalah login dan todo, jadi user akan login terlebih dahulu dengan username dan password yang sudah ditentukan kemudian baru bisa masuk dan mengakses crud todoApp.
+disini saya akan membuatnya dengan tema _**todoApp**_. Halaman yang akan dibuat adalah login dan todo, jadi user akan login terlebih dahulu dengan username dan password yang sudah ditentukan kemudian baru bisa masuk dan mengakses crud todoApp.
 
 beberapa bagian project agar lebih mudah untuk dikerjakan:
 * Membuat front end (angular)
@@ -26,7 +28,7 @@ Untuk membuat tampilan dari aplikasi, disini saya menggunakan material desain da
 
 ![4](https://user-images.githubusercontent.com/62331636/88667700-4f682d80-d114-11ea-94f2-33cdf6deb294.PNG)
 
-Kemudian buat folder material di dalam folder app, lalu di folder material tersebut kita buat sebuah file dengan nama material.ts untuk memasukkan beberapa komponen material angular, sesuaikan menjadi seperti ini.
+Kemudian buat folder _**material**_ di dalam folder _**app**_, lalu di folder material tersebut kita buat sebuah file dengan nama _**material.ts**_ untuk memasukkan beberapa komponen material angular, sesuaikan menjadi seperti ini.
 
 ![5](https://user-images.githubusercontent.com/62331636/88667703-50995a80-d114-11ea-8db4-4d3399ac2c1f.PNG)
 
@@ -34,7 +36,7 @@ Kemudian buat folder material di dalam folder app, lalu di folder material terse
 
 ![5b](https://user-images.githubusercontent.com/62331636/88667752-60b13a00-d114-11ea-9a98-297f884392f0.PNG)
 
-Kemudian buka app.module.ts dan tambahkan module material desain yang sudah kita buat.
+Kemudian buka _**app.module.ts**_ dan tambahkan module material desain yang sudah kita buat.
 
 ![6](https://user-images.githubusercontent.com/62331636/88667755-6149d080-d114-11ea-9e1c-81b3d70f32db.PNG)
 
@@ -44,7 +46,7 @@ Selengkapnya tentang material desain angular bisa dibaca di dokumentasi resminya
 
 Untuk memudahkan navigasi antar halaman maka kita perlu untuk mengatur routingnya.
 
-Buka app-routing.module.ts kemudian import LoginComponent dan TodoComponent lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
+Buka _**app-routing.module.ts**_ kemudian _**import LoginComponent**_ dan _**TodoComponent**_ lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
 
 ![7](https://user-images.githubusercontent.com/62331636/88667759-61e26700-d114-11ea-9677-6383da40dda4.PNG)
 
@@ -55,13 +57,13 @@ Jadi ketika path nya kosong misal localhost, maka akan redirect otomatis ke loca
 ### 4. Membuat desain UI halaman utama
 Nah, dibagian ini saya akan membuat desain tampilan untuk halaman utama, login, dan juga todo.
 
-Pertama buka app.component.html hapus semua kode yang ada kemudian tambahkan sebuah toolbar.
+Pertama buka _**app.component.html**_ hapus semua kode yang ada kemudian tambahkan sebuah toolbar.
 
 ![8](https://user-images.githubusercontent.com/62331636/88667767-63139400-d114-11ea-974f-86596173c8d6.PNG)
 
-router-outlet kita gunakan untuk menampung atau menampilkan halaman yang sudah kita routing.
+**router-outlet** kita gunakan untuk menampung atau menampilkan halaman yang sudah kita routing.
 
-Lanjut ke file login.component.html kita akan membuat tampilan form login sederhana, kodenya adalah berikut.
+Lanjut ke file _**login.component.html**_ kita akan membuat tampilan form login sederhana, kodenya adalah berikut.
 
 ![9](https://user-images.githubusercontent.com/62331636/88667770-63ac2a80-d114-11ea-8981-15abdcb8a511.PNG)
 
@@ -69,11 +71,11 @@ Jangan lupa tambahkan css pada login.component.css dengan kode css berikut.
 
 ![10](https://user-images.githubusercontent.com/62331636/88667776-64dd5780-d114-11ea-9038-a338ae6f481f.PNG)
 
-Ohiya, penting jangan lupa untuk menambahkan form module ke dalam app.module.ts supaya bisa memproses inputan pada form.
+Ohiya, penting jangan lupa untuk menambahkan form module ke dalam _**app.module.ts**_ supaya bisa memproses inputan pada form.
 
 ![11](https://user-images.githubusercontent.com/62331636/88667780-6575ee00-d114-11ea-85f0-458bdcc021da.PNG)
 
-Selanjutnya buka file login.component.ts disini kita akan menambahkan data dan fungsi untuk login ke aplikasi todo, kita pakai logika if disini, dan ini kita buat sementara saja sebelum nantinya kita masuk ke bagain backend dan database, oke sesuaikan kodenya seperti ini.
+Selanjutnya buka file _**login.component.ts**_ disini kita akan menambahkan data dan fungsi untuk login ke aplikasi todo, kita pakai logika if disini, dan ini kita buat sementara saja sebelum nantinya kita masuk ke bagain backend dan database, oke sesuaikan kodenya seperti ini.
 
 ![12](https://user-images.githubusercontent.com/62331636/88667783-660e8480-d114-11ea-8609-2543379097fe.PNG)
 
@@ -81,13 +83,13 @@ Sekarang tampilan halaman login menjadi seperti ini.
 
 ![13](https://user-images.githubusercontent.com/62331636/88667788-673fb180-d114-11ea-87a5-ce521dd4c534.png)
 
-Kemudian kita lanjut mengatur tampilan halaman todo, buka todo.component.html kemudian tambahkan kode html berikut.
+Kemudian kita lanjut mengatur tampilan halaman todo, buka _**todo.component.html**_ kemudian tambahkan kode html berikut.
 
 ![14](https://user-images.githubusercontent.com/62331636/88667792-67d84800-d114-11ea-8d61-393b032fa681.PNG)
 
 ![14a](https://user-images.githubusercontent.com/62331636/88667799-6870de80-d114-11ea-8424-b2e2dad9ebae.PNG)
 
-Jangan lupa tambahkan css pada todo.component.css
+Jangan lupa tambahkan css pada _**todo.component.css**_
 
 ![15](https://user-images.githubusercontent.com/62331636/88667801-69097500-d114-11ea-8c1c-74b9b6012367.PNG)
 
@@ -101,21 +103,21 @@ Sebelumnya buat dulu komponen baru untuk tambah data, ketikka perintah berikut.
 
 ![17](https://user-images.githubusercontent.com/62331636/88667806-6ad33880-d114-11ea-92a5-d989b59ff0c7.PNG)
 
-Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya.
+Setelah terbentuk filenya, buka _**tambah-data.component.html**_ dan tambahkan kode berikut untuk mengatur tampilannya.
 
 ![18](https://user-images.githubusercontent.com/62331636/88667808-6b6bcf00-d114-11ea-8d79-20babed22bbc.PNG)
 
-Karena kita akan menampilkan dialog, maka buka app.module.ts dan tambahkan entryComponents berikut.
+Karena kita akan menampilkan dialog, maka buka _**app.module.ts**_ dan tambahkan _**entryComponents**_ berikut.
 
 ![19](https://user-images.githubusercontent.com/62331636/88667809-6c046580-d114-11ea-8710-2012077d8aff.PNG)
 
-Next, pada todo.component.ts tambahkan kode berikut.
+Next, pada _**todo.component.ts**_ tambahkan kode berikut.
 
 ![20](https://user-images.githubusercontent.com/62331636/88667813-6c9cfc00-d114-11ea-8ec4-bb833389ced8.PNG)
 
 ![20a](https://user-images.githubusercontent.com/62331636/88667816-6d359280-d114-11ea-848f-72af485f1f8a.PNG)
 
-Fungsi buatKegiatan() berfungsi untuk menampilkan dialog tambah-data yang sudah kita buat, sehingga tampilannya menjadi seperti ini.
+Fungsi _**buatKegiatan()**_ berfungsi untuk menampilkan dialog tambah-data yang sudah kita buat, sehingga tampilannya menjadi seperti ini.
 
 ![21](https://user-images.githubusercontent.com/62331636/88667820-6dce2900-d114-11ea-88d3-0b8d9a3303d6.png)
 
@@ -124,11 +126,11 @@ Fungsi buatKegiatan() berfungsi untuk menampilkan dialog tambah-data yang sudah 
 ### 5. Install codeigniter 4
 Pertama download dulu coigniter 4 di https://codeigniter.com/download
 
-Kemudian extract hasil download tersebut dan ganti nama foldernya menjadi ci4_restApi
+Kemudian extract hasil download tersebut dan ganti nama foldernya menjadi _**ci4_restApi**_
 
-Silahkan buka project rest api tersebut ke dalam kode editor favorit kalian. Untuk menjalankan project codeigniter, masuk dulu ke folder projectnya lalu klik kanan open terminal or cmd dan ketikkan perintah php spark serve
+Silahkan buka project rest api tersebut ke dalam kode editor favorit kalian. Untuk menjalankan project codeigniter, masuk dulu ke folder projectnya lalu klik kanan open terminal or cmd dan ketikkan perintah _**php spark serve**_
 
-Jangan lupa untuk mengganti CI_ENVIRONMENT = production menjadi CI_ENVIRONMENT = development pada file .env (jika namanya env ubah menjadi .env)
+Jangan lupa untuk mengganti **CI_ENVIRONMENT** = **production** menjadi **CI_ENVIRONMENT** = development pada file .env (jika namanya env ubah menjadi .env)
 
 Untuk lebih jelasnya saya pernah membuat video instalasi, bisa diliat pada Cara Install Codeigniter 4
 
@@ -226,4 +228,137 @@ Jangan lupa untuk menjalankan server CI terlebih dahulu dengan perintah php spar
 
 Kemudian tulisankan localhost:8080/todo dengan method GET, maka hasilnya akan seperti ini.
 
+![34](https://user-images.githubusercontent.com/62331636/88678074-a70c9600-d120-11ea-97d4-6e78cb264f0b.png)
+
+Bisa diliat bahwa data sudah bisa kita tampilkan dengan format JSON. Kita juga bisa melakukan create, update, dan delete data dengan mengganti methodnya dan sesuaikan url nya.
+
+# Bagian 3 integrasi angular dan codeigniter
+Setelah sebelumnya kita sudah membuat front end angular untuk tampilan dan backend codeigniter untuk rest apinya. Sekarang kita akan melakukan integrasi atau menggabungkan keduanya sehingga menghasilkan aplikasi todo yang memuat operasi CRUD dengan data yang disimpan pada database.
+
+Oke masih semangat ? let's code again...
+
+### 15. Koneksi ke rest api
+Sekarang kita akan coba untuk melakukan koneksi antara angular dengan rest api yang sudah kita buat.
+
+Karena kita masih menggunakan local server, maka perlu disediakan web server lokal dan yang akan kita gunakan adalah xampp. Oke langsung saja start xampp kalian.
+
+Kemudian pindahkan projek rest api yang sudah dibuat ke dalam folder htdocs di xampp kalian dan ganti namanya menjadi rest-api sehingga menjadi seperti ini.
+
 ![35](https://user-images.githubusercontent.com/62331636/88667873-7cb4db80-d114-11ea-8061-a1160eb62723.png)
+
+Lalu tambahkan module http client ke dalam app.module.ts.
+
+![36](https://user-images.githubusercontent.com/62331636/88667875-7d4d7200-d114-11ea-923a-0dfdaa67fa72.PNG)
+
+Selanjutnya buat api service pada angular dengan perintah berikut.
+
+![37](https://user-images.githubusercontent.com/62331636/88667878-7e7e9f00-d114-11ea-9366-353cbf5e08d4.PNG)
+
+Maka akan terbentuk dua file yaitu api.service.ts dan api.service.spec.ts. Di dalam file api.service.ts tambahkan dan sesuaikan kodenya sehingga menjadi seperti ini.
+
+![38](https://user-images.githubusercontent.com/62331636/88667880-7f173580-d114-11ea-887a-d14d1b03aba3.PNG)
+
+apiUrl merupakan base url dari rest api yang sudah kita buat yang di dalamnya bisa mengakses fungsi CRUD, sedangkan fungsi baca() merupakan sebuah fungsi yang akan kita gunakan untuk membaca data dari api.
+
+Kemudian buka file todo.component.ts dan tambah dan sesauikan kodenya menjadi seperti ini.
+
+![39](https://user-images.githubusercontent.com/62331636/88667882-80486280-d114-11ea-9e01-252730b70027.PNG)
+
+fungsi getData() kita gunakan untuk mengambil atau membaca data dari api ke aplikasi angular yang kita buat.
+
+Jalankan aplikasi angular dengan perintah ng s --o kemudian cek konsole (f12) dan pada menu network kemudian todo dan seharusnya data sudah berhasil ditampilkan seperti berikut ini.
+
+![40](https://user-images.githubusercontent.com/62331636/88667884-80e0f900-d114-11ea-8aad-3af3f587f7e0.png)
+
+### 16. Menampilkan data ke user interface
+Setelah front end dan backend berhasil kita integrasikan, sekarang kita tinggal menampilkan datanya ke dalam user interface yang sudah kita buat.
+
+Buka file todo.component.html dan sesuaikan kode yang ada menjadi seperti berikut.
+
+![41](https://user-images.githubusercontent.com/62331636/88667891-82122600-d114-11ea-9ce0-ff63a4a839eb.PNG)
+
+![41a](https://user-images.githubusercontent.com/62331636/88667892-82aabc80-d114-11ea-89e8-462cc692ce7e.PNG)
+
+Kita melakukan perulangan di dalam list item tersebut sehingga hasilnya menjadi seperti ini.
+
+![42](https://user-images.githubusercontent.com/62331636/88667894-83435300-d114-11ea-81b1-25d7b71436bf.png)
+
+### 17. Membuat fungsi insert data
+Buka file api.service.ts kemudian tambahkan fungsi simpan() dengan method http post untuk membuat data baru, sehingga fungsinya seperti berikut.
+
+![43](https://user-images.githubusercontent.com/62331636/88667897-84748000-d114-11ea-9597-5ffd90374047.PNG)
+
+Fungsi diatas akan memanggil method create yang sudah dibuat pada codeigniter 4 karena menggunakan ResourceController sebagai parent dari controller dalam pembuatan rest. Ada juga method show, edit, dan delete.
+
+Lalu buka `tambah-data.component.ts dan sesuaikan kodenya menjadi seperti berikut.
+
+![44](https://user-images.githubusercontent.com/62331636/88667900-850d1680-d114-11ea-8c30-2d8289f4e01f.PNG)
+
+![44a](https://user-images.githubusercontent.com/62331636/88667903-85a5ad00-d114-11ea-8137-f2469b891fc4.PNG)
+
+menambahkan fungsi insert untuk memanggil api dan melakukan penambahan data sesaui method pada api.
+
+Sekarang buka tambah-data.component.html kemudian tambahkan ngModel dan juga onclick sehingga menjadi seperti ini.
+
+![45](https://user-images.githubusercontent.com/62331636/88667906-863e4380-d114-11ea-9728-b99f9fe70bea.PNG)
+
+### 18. Membuat fungsi edit data
+Buka kembali file api.service.ts dan tambahkan fungsi ubah seperti berikut.
+
+![46](https://user-images.githubusercontent.com/62331636/88667907-86d6da00-d114-11ea-8e05-d9d3e01a2800.PNG)
+
+Fungsi diatas akan melakukan edit data sesuai dengan id data dan kita menggunakan method put.
+
+Lalu tambahkan fungsi editTodo pada file todo.component.ts untuk memunculkan dialog edit.
+
+![47](https://user-images.githubusercontent.com/62331636/88667911-88080700-d114-11ea-9c6f-6133e159c8ae.PNG)
+
+Dan jangan lupa di todo.component.html tambahkan trigger click pada button edit seperti ini.
+
+![48](https://user-images.githubusercontent.com/62331636/88667916-88a09d80-d114-11ea-8d47-57c837c87f75.PNG)
+
+Selanjutnya buka tambah-data.component.ts dan sesuaikan fungsi insert menjadi seperti berikut.
+
+![49](https://user-images.githubusercontent.com/62331636/88667919-89393400-d114-11ea-9973-4e9da14295d8.PNG)
+
+Oke jadi ketika id nya kosong maka insert data baru, namun ketika idnya ada maka akan di update sesaui id.
+
+### 19. Membuat fungsi hapus data
+Buka lagi file api.service.ts dan tambahkan fungs hapus dengan method delete by id seperti berikut.
+
+![50](https://user-images.githubusercontent.com/62331636/88667922-89d1ca80-d114-11ea-8c14-aeb26d608912.PNG)
+
+Terakhir di todo.component.ts tambahkan fungsi hapusTodo dengan paramter id sehingga seperti ini.
+
+![51](https://user-images.githubusercontent.com/62331636/88667923-8a6a6100-d114-11ea-818d-dceda348790b.PNG)
+
+Dan tambahkan trigger onclick pada button hapus di file todo.component.html
+
+![52](https://user-images.githubusercontent.com/62331636/88667925-8b02f780-d114-11ea-95ea-ab6bdea79782.PNG)
+
+Kode diatas berfungsi untuk menghapus data berdasarkan id nya.
+
+### 20. Penutup
+Selamat kita sudah menyelesaikan project membuat aplikasi menggunakan angular sebagai front end dan codeigniter 4 sebagai back end. Tetap semangat, stay coding and stay awesome.
+
+Untuk hasilnya seperti berikut.
+
+![53](https://user-images.githubusercontent.com/62331636/88667929-8c342480-d114-11ea-9a61-c81b1b72ca39.png)
+
+Ketika login berhasil masuk ke halaman todo yang membuat CRUD :
+
+![54](https://user-images.githubusercontent.com/62331636/88667932-8cccbb00-d114-11ea-82a0-5740c7ac528c.png)
+
+Tambah data :
+
+![55](https://user-images.githubusercontent.com/62331636/88667935-8dfde800-d114-11ea-9370-722ed4480676.png)
+
+![56](https://user-images.githubusercontent.com/62331636/88667939-8e967e80-d114-11ea-9b7d-56acaa95abf8.png)
+
+Edit data :
+
+![57](https://user-images.githubusercontent.com/62331636/88667942-8f2f1500-d114-11ea-9bfb-3de737eca7e2.png)
+
+Hapus data :
+
+![58](https://user-images.githubusercontent.com/62331636/88667944-8fc7ab80-d114-11ea-8ea1-817c9f67b81f.png)
