@@ -24,11 +24,11 @@ Maka akan tercipta dua buah folder untuk komponen login dan todo.
 ![3](https://user-images.githubusercontent.com/62331636/88667696-4ecf9700-d114-11ea-8d85-202a4fe5fa87.png)
 
 ### 2. Menginstall material desain
-Untuk membuat tampilan dari aplikasi, disini saya menggunakan material desain dari google. Untuk menggunakannya kita perlu menginstallnya dulu dengan perintah berikut:
+Untuk membuat tampilan dari aplikasi, saya menggunakan material desain dari google. Cara menggunakannya kita perlu menginstallnya dulu dengan perintah berikut:
 
 ![4](https://user-images.githubusercontent.com/62331636/88667700-4f682d80-d114-11ea-94f2-33cdf6deb294.PNG)
 
-Kemudian buat folder _**material**_ di dalam folder _**app**_, lalu di folder material tersebut kita buat sebuah file dengan nama _**material.ts**_ untuk memasukkan beberapa komponen material angular, sesuaikan menjadi seperti ini.
+Kemudian buat folder _**material**_ di dalam folder _**app**_, selanjutnya di folder material tersebut kita buat sebuah file dengan nama _**material.ts**_ untuk memasukkan beberapa komponen material angular, sesuaikan menjadi seperti ini.
 
 ![5](https://user-images.githubusercontent.com/62331636/88667703-50995a80-d114-11ea-8db4-4d3399ac2c1f.PNG)
 
@@ -36,15 +36,15 @@ Kemudian buat folder _**material**_ di dalam folder _**app**_, lalu di folder ma
 
 ![5b](https://user-images.githubusercontent.com/62331636/88667752-60b13a00-d114-11ea-9a98-297f884392f0.PNG)
 
-Kemudian buka _**app.module.ts**_ dan tambahkan module material desain yang sudah kita buat.
+Kemudian buka _**app.module.ts**_ lalu tambahkan module material desain yang sudah kita buat.
 
 ![6](https://user-images.githubusercontent.com/62331636/88667755-6149d080-d114-11ea-9e1c-81b3d70f32db.PNG)
 
-Selengkapnya tentang material desain angular bisa dibaca di dokumentasi resminya https://material.angular.io/
+Untuk lebih lengkap material desain angular bisa dibaca di dokumentasi resminya https://material.angular.io/
 
 ### 3. Mengatur routing
 
-Untuk memudahkan navigasi antar halaman maka kita perlu untuk mengatur routingnya.
+Untuk memudahkan navigasi antar halaman maka perlu untuk mengatur routingnya.
 
 Buka _**app-routing.module.ts**_ kemudian _**import LoginComponent**_ dan _**TodoComponent**_ lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
 
@@ -67,11 +67,11 @@ Lanjut ke file _**login.component.html**_ kita akan membuat tampilan form login 
 
 ![9](https://user-images.githubusercontent.com/62331636/88667770-63ac2a80-d114-11ea-8981-15abdcb8a511.PNG)
 
-Jangan lupa tambahkan css pada login.component.css dengan kode css berikut.
+Jangan lupa tambahkan _**css**_ pada _**login.component.css**_ dengan kode css berikut.
 
 ![10](https://user-images.githubusercontent.com/62331636/88667776-64dd5780-d114-11ea-9038-a338ae6f481f.PNG)
 
-Ohiya, penting jangan lupa untuk menambahkan form module ke dalam _**app.module.ts**_ supaya bisa memproses inputan pada form.
+jangan lupa untuk menambahkan form module ke dalam _**app.module.ts**_ agar bisa memproses inputan pada form.
 
 ![11](https://user-images.githubusercontent.com/62331636/88667780-6575ee00-d114-11ea-85f0-458bdcc021da.PNG)
 
@@ -131,8 +131,6 @@ Kemudian extract hasil download tersebut dan ganti nama foldernya menjadi _**ci4
 Silahkan buka project rest api tersebut ke dalam kode editor favorit kalian. Untuk menjalankan project codeigniter, masuk dulu ke folder projectnya lalu klik kanan open terminal or cmd dan ketikkan perintah _**php spark serve**_
 
 Jangan lupa untuk mengganti **CI_ENVIRONMENT** = **production** menjadi **CI_ENVIRONMENT** = development pada file .env (jika namanya env ubah menjadi .env)
-
-Untuk lebih jelasnya saya pernah membuat video instalasi, bisa diliat pada Cara Install Codeigniter 4
 
 ### 6. Koneksi ke database
 
