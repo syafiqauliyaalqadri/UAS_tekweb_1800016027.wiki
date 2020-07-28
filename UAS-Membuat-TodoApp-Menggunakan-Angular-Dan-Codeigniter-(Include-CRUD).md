@@ -172,3 +172,58 @@ Kode diatas berfungsi untuk menangani resource controller.
 ### 10. Membuat fungsi tambah data
 Buka file Mtodo.php dan tambahkan fungsi berikut ini.
 
+![27](https://user-images.githubusercontent.com/62331636/88667843-7292dd00-d114-11ea-8b31-c311110005ad.PNG)
+
+Fungsi insertData berfungsi untuk melakukan insert/menambah data ke dalam database.
+
+Kemudian buka controller Todo.php dan tambahkan juga fungsi create untuk memanggil fungsi yang ada pada model sehingga bisa menambah data.
+
+![28](https://user-images.githubusercontent.com/62331636/88667846-73c40a00-d114-11ea-843c-78b8eb3c6d15.PNG)
+
+![28a](https://user-images.githubusercontent.com/62331636/88667848-745ca080-d114-11ea-83a0-2ed001f8ed7e.PNG)
+
+### 11. Menambahkan fungsi show dan edit
+Masih di controller Todo.php tambahkan kode berikut.
+
+![29](https://user-images.githubusercontent.com/62331636/88667850-74f53700-d114-11ea-92a4-c1bda7c09460.PNG)
+
+![29a](https://user-images.githubusercontent.com/62331636/88667854-76266400-d114-11ea-83b6-5c9522ca6bdb.PNG)
+
+![29b](https://user-images.githubusercontent.com/62331636/88667857-76befa80-d114-11ea-973f-765c3c08beb3.PNG)
+
+Kode diatas bergungsi untuk manampilkan detail dari data berdasarkan id.
+
+### 12. Menambah fungsi update
+Buka file model Mtodo.php kemudian tambahkan fungsi updateTodo untuk melakukan update pada data.
+
+![30](https://user-images.githubusercontent.com/62331636/88667860-77579100-d114-11ea-9f05-3029eda28b5d.PNG)
+
+Kemudian bukan file Todo.php dan tambahkan fungsi update berikut.
+
+![31](https://user-images.githubusercontent.com/62331636/88667864-7888be00-d114-11ea-8936-d1813aca476a.PNG)
+
+![31a](https://user-images.githubusercontent.com/62331636/88667866-79215480-d114-11ea-82f3-26ad7ecb1163.PNG)
+
+jangan lupa simpan hasilnya.
+
+### 13. Menambahkan fungsi delete
+Terakhir kita tambahkan fungsi untuk menghapus data, buka Mtodo.php dan tambahkan fungsi deleteTodo berikut.
+
+![32](https://user-images.githubusercontent.com/62331636/88667868-7a528180-d114-11ea-912b-f0f418949758.PNG)
+
+Kemudian pada controllernya tambahkan fungsi delete.
+
+![33](https://user-images.githubusercontent.com/62331636/88667870-7aeb1800-d114-11ea-9d1d-dd95c4e86294.PNG)
+
+![33a](https://user-images.githubusercontent.com/62331636/88667871-7c1c4500-d114-11ea-94b4-0c5672dc4e2f.PNG)
+
+### 14. Testing
+Untuk mengecek apakah rest api yang sudah kita buat berjalan dengan baik, kita bisa cek menggunakan aplikasi postman. Jika belum punya silahkan download (https://www.postman.com/downloads/) kemudian install seperti biasa.
+
+Setelah postman di install, silahkan buka.
+
+Jangan lupa untuk menjalankan server CI terlebih dahulu dengan perintah php spark serve.
+
+Kemudian tulisankan localhost:8080/todo dengan method GET, maka hasilnya akan seperti ini.
+
+![35](https://user-images.githubusercontent.com/62331636/88667873-7cb4db80-d114-11ea-8061-a1160eb62723.png)
