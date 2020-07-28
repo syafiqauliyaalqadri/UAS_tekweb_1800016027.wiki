@@ -62,3 +62,113 @@ Pertama buka app.component.html hapus semua kode yang ada kemudian tambahkan seb
 router-outlet kita gunakan untuk menampung atau menampilkan halaman yang sudah kita routing.
 
 Lanjut ke file login.component.html kita akan membuat tampilan form login sederhana, kodenya adalah berikut.
+
+![9](https://user-images.githubusercontent.com/62331636/88667770-63ac2a80-d114-11ea-8981-15abdcb8a511.PNG)
+
+Jangan lupa tambahkan css pada login.component.css dengan kode css berikut.
+
+![10](https://user-images.githubusercontent.com/62331636/88667776-64dd5780-d114-11ea-9038-a338ae6f481f.PNG)
+
+Ohiya, penting jangan lupa untuk menambahkan form module ke dalam app.module.ts supaya bisa memproses inputan pada form.
+
+![11](https://user-images.githubusercontent.com/62331636/88667780-6575ee00-d114-11ea-85f0-458bdcc021da.PNG)
+
+Selanjutnya buka file login.component.ts disini kita akan menambahkan data dan fungsi untuk login ke aplikasi todo, kita pakai logika if disini, dan ini kita buat sementara saja sebelum nantinya kita masuk ke bagain backend dan database, oke sesuaikan kodenya seperti ini.
+
+![12](https://user-images.githubusercontent.com/62331636/88667783-660e8480-d114-11ea-8609-2543379097fe.PNG)
+
+Sekarang tampilan halaman login menjadi seperti ini.
+
+![13](https://user-images.githubusercontent.com/62331636/88667788-673fb180-d114-11ea-87a5-ce521dd4c534.png)
+
+Kemudian kita lanjut mengatur tampilan halaman todo, buka todo.component.html kemudian tambahkan kode html berikut.
+
+![14](https://user-images.githubusercontent.com/62331636/88667792-67d84800-d114-11ea-8d61-393b032fa681.PNG)
+
+![14a](https://user-images.githubusercontent.com/62331636/88667799-6870de80-d114-11ea-8424-b2e2dad9ebae.PNG)
+
+Jangan lupa tambahkan css pada todo.component.css
+
+![15](https://user-images.githubusercontent.com/62331636/88667801-69097500-d114-11ea-8c1c-74b9b6012367.PNG)
+
+Maka hasilnya akan seperti ini
+
+![16](https://user-images.githubusercontent.com/62331636/88667803-69a20b80-d114-11ea-9180-0a17f19d1f20.png)
+
+Selanjutnya kita akan membuat dialog untuk menambahkan data / kegiatan. Saya menggunakan komponen dialog material desain.
+
+Sebelumnya buat dulu komponen baru untuk tambah data, ketikka perintah berikut.
+
+![17](https://user-images.githubusercontent.com/62331636/88667806-6ad33880-d114-11ea-92a5-d989b59ff0c7.PNG)
+
+Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya.
+
+![18](https://user-images.githubusercontent.com/62331636/88667808-6b6bcf00-d114-11ea-8d79-20babed22bbc.PNG)
+
+Karena kita akan menampilkan dialog, maka buka app.module.ts dan tambahkan entryComponents berikut.
+
+![19](https://user-images.githubusercontent.com/62331636/88667809-6c046580-d114-11ea-8710-2012077d8aff.PNG)
+
+Next, pada todo.component.ts tambahkan kode berikut.
+
+![20](https://user-images.githubusercontent.com/62331636/88667813-6c9cfc00-d114-11ea-8ec4-bb833389ced8.PNG)
+
+![20a](https://user-images.githubusercontent.com/62331636/88667816-6d359280-d114-11ea-848f-72af485f1f8a.PNG)
+
+Fungsi buatKegiatan() berfungsi untuk menampilkan dialog tambah-data yang sudah kita buat, sehingga tampilannya menjadi seperti ini.
+
+![21](https://user-images.githubusercontent.com/62331636/88667820-6dce2900-d114-11ea-88d3-0b8d9a3303d6.png)
+
+# Bagian 2 membuat back end (codeigniter 4)
+
+### 5. Install codeigniter 4
+Pertama download dulu coigniter 4 di https://codeigniter.com/download
+
+Kemudian extract hasil download tersebut dan ganti nama foldernya menjadi ci4_restApi
+
+Silahkan buka project rest api tersebut ke dalam kode editor favorit kalian. Untuk menjalankan project codeigniter, masuk dulu ke folder projectnya lalu klik kanan open terminal or cmd dan ketikkan perintah php spark serve
+
+Jangan lupa untuk mengganti CI_ENVIRONMENT = production menjadi CI_ENVIRONMENT = development pada file .env (jika namanya env ubah menjadi .env)
+
+Untuk lebih jelasnya saya pernah membuat video instalasi, bisa diliat pada Cara Install Codeigniter 4
+
+### 6. Koneksi ke database
+
+Sebelumnya silahkan buat databasenya terlebih dahulu, disini saya membuat database dengan nama rest_ci4 lalu di dalamnya saya buat sebuah tabel dengan nama todo yang memiliki 4 kolom(id[auto increment], judul, deskripsi, jadwal_selesai) jangan lupa juga untuk isi datanya.
+
+![22](https://user-images.githubusercontent.com/62331636/88667824-6e66bf80-d114-11ea-9893-845fdb63f7f2.png)
+
+Kemudian buka file .env dan cari bagian database lalu uncomment dan sesuaikan menjadi seperti ini.
+
+![23](https://user-images.githubusercontent.com/62331636/88667826-6eff5600-d114-11ea-904a-5c4321eca6b2.PNG)
+
+Sesuaikan nama database kalian jika berbeda.
+
+### 7. Membuat Model
+Pada folder Models silahkan buat file baru dengan nama Mtodo.php kemudian isi dengan kode berikut
+
+![24](https://user-images.githubusercontent.com/62331636/88667830-70308300-d114-11ea-9a1b-cbd2754bcba6.PNG)
+
+Fungsi getTodo akan kita gunakan untuk mengambil data di dalam tabel, jika id nya kosong maka semua data akan ditampilkan, namun jika id nya ada maka akan ditampilkan data berdasarkan id.
+
+### 8. Membuat controller
+Pada folder Controllers buat sebuah file dengan nama Todo.php yang akan kita jadikan sebagai controllernya. Setelah itu sesuaikan kodenya menjadi seperti berikut.
+
+![25](https://user-images.githubusercontent.com/62331636/88667834-70c91980-d114-11ea-932e-c40bb8e6d017.PNG)
+
+![25a](https://user-images.githubusercontent.com/62331636/88667838-7161b000-d114-11ea-95ff-93fa003efb5f.PNG)
+
+Disini kita menggunakan ResourceController sebagai parent dari controller yang memuat berbagai macam fungsi seperti edit, delete, dll. yang akan mempermudah kita dalam membuat CRUD.
+
+Kemudian variabel $format bertugas untuk mengatur format data yang ditampilkan dalam hal ini adalaj JSON. Saya juga membuat objek $mtodo agar bisa mengakses fungsi yang ada di dalam model Mtodo.php.
+
+### 9. Mengatur resources todo
+Buka file Routes.php kemdudian tambahkan kode berikut ini dibawah $routes->get('/', 'Home::index'); sehingga menjadi seperti berikut.
+
+![26](https://user-images.githubusercontent.com/62331636/88667841-71fa4680-d114-11ea-86e4-502291703ecf.PNG)
+
+Kode diatas berfungsi untuk menangani resource controller.
+
+### 10. Membuat fungsi tambah data
+Buka file Mtodo.php dan tambahkan fungsi berikut ini.
+
