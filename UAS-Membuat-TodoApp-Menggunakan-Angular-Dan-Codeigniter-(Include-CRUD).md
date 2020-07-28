@@ -136,56 +136,56 @@ Untuk lebih jelasnya saya pernah membuat video instalasi, bisa diliat pada Cara 
 
 ### 6. Koneksi ke database
 
-Sebelumnya silahkan buat databasenya terlebih dahulu, disini saya membuat database dengan nama rest_ci4 lalu di dalamnya saya buat sebuah tabel dengan nama todo yang memiliki 4 kolom(id[auto increment], judul, deskripsi, jadwal_selesai) jangan lupa juga untuk isi datanya.
+Sebelumnya silahkan buat databasenya terlebih dahulu, disini saya membuat database dengan nama _**rest_ci4**_ lalu di dalamnya saya buat sebuah tabel dengan nama _**todo**_ yang memiliki 4 kolom(id[auto increment], judul, deskripsi, jadwal_selesai) jangan lupa juga untuk isi datanya.
 
 ![22](https://user-images.githubusercontent.com/62331636/88667824-6e66bf80-d114-11ea-9893-845fdb63f7f2.png)
 
-Kemudian buka file .env dan cari bagian database lalu uncomment dan sesuaikan menjadi seperti ini.
+Kemudian buka file _**.env**_ dan cari bagian database lalu uncomment dan sesuaikan menjadi seperti ini.
 
 ![23](https://user-images.githubusercontent.com/62331636/88667826-6eff5600-d114-11ea-904a-5c4321eca6b2.PNG)
 
 Sesuaikan nama database kalian jika berbeda.
 
 ### 7. Membuat Model
-Pada folder Models silahkan buat file baru dengan nama Mtodo.php kemudian isi dengan kode berikut
+Pada folder _**Models**_ silahkan buat file baru dengan nama _**Mtodo.php**_ kemudian isi dengan kode berikut
 
 ![24](https://user-images.githubusercontent.com/62331636/88667830-70308300-d114-11ea-9a1b-cbd2754bcba6.PNG)
 
-Fungsi getTodo akan kita gunakan untuk mengambil data di dalam tabel, jika id nya kosong maka semua data akan ditampilkan, namun jika id nya ada maka akan ditampilkan data berdasarkan id.
+Fungsi _**getTodo**_ akan kita gunakan untuk mengambil data di dalam tabel, jika id nya kosong maka semua data akan ditampilkan, namun jika id nya ada maka akan ditampilkan data berdasarkan id.
 
 ### 8. Membuat controller
-Pada folder Controllers buat sebuah file dengan nama Todo.php yang akan kita jadikan sebagai controllernya. Setelah itu sesuaikan kodenya menjadi seperti berikut.
+Pada folder _**Controllers**_ buat sebuah file dengan nama _**Todo.php**_ yang akan kita jadikan sebagai controllernya. Setelah itu sesuaikan kodenya menjadi seperti berikut.
 
 ![25](https://user-images.githubusercontent.com/62331636/88667834-70c91980-d114-11ea-932e-c40bb8e6d017.PNG)
 
 ![25a](https://user-images.githubusercontent.com/62331636/88667838-7161b000-d114-11ea-95ff-93fa003efb5f.PNG)
 
-Disini kita menggunakan ResourceController sebagai parent dari controller yang memuat berbagai macam fungsi seperti edit, delete, dll. yang akan mempermudah kita dalam membuat CRUD.
+Disini kita menggunakan _**ResourceController**_ sebagai parent dari controller yang memuat berbagai macam fungsi seperti edit, delete, dll. yang akan mempermudah kita dalam membuat CRUD.
 
-Kemudian variabel $format bertugas untuk mengatur format data yang ditampilkan dalam hal ini adalaj JSON. Saya juga membuat objek $mtodo agar bisa mengakses fungsi yang ada di dalam model Mtodo.php.
+Kemudian variabel _**$format**_ bertugas untuk mengatur format data yang ditampilkan dalam hal ini adalaj **JSON**. Saya juga membuat objek _**$mtodo**_ agar bisa mengakses fungsi yang ada di dalam model _**Mtodo.php.**_
 
 ### 9. Mengatur resources todo
-Buka file Routes.php kemdudian tambahkan kode berikut ini dibawah $routes->get('/', 'Home::index'); sehingga menjadi seperti berikut.
+Buka file _**Routes.php**_ kemdudian tambahkan kode berikut ini dibawah _**$routes->get('/', 'Home::index');**_ sehingga menjadi seperti berikut.
 
 ![26](https://user-images.githubusercontent.com/62331636/88667841-71fa4680-d114-11ea-86e4-502291703ecf.PNG)
 
 Kode diatas berfungsi untuk menangani resource controller.
 
 ### 10. Membuat fungsi tambah data
-Buka file Mtodo.php dan tambahkan fungsi berikut ini.
+Buka file _**Mtodo.php**_ dan tambahkan fungsi berikut ini.
 
 ![27](https://user-images.githubusercontent.com/62331636/88667843-7292dd00-d114-11ea-8b31-c311110005ad.PNG)
 
-Fungsi insertData berfungsi untuk melakukan insert/menambah data ke dalam database.
+Fungsi __**insertData**__ berfungsi untuk melakukan insert/menambah data ke dalam database.
 
-Kemudian buka controller Todo.php dan tambahkan juga fungsi create untuk memanggil fungsi yang ada pada model sehingga bisa menambah data.
+Kemudian buka controller _**Todo.php**_ dan tambahkan juga fungsi __**create**__ untuk memanggil fungsi yang ada pada model sehingga bisa menambah data.
 
 ![28](https://user-images.githubusercontent.com/62331636/88667846-73c40a00-d114-11ea-843c-78b8eb3c6d15.PNG)
 
 ![28a](https://user-images.githubusercontent.com/62331636/88667848-745ca080-d114-11ea-83a0-2ed001f8ed7e.PNG)
 
 ### 11. Menambahkan fungsi show dan edit
-Masih di controller Todo.php tambahkan kode berikut.
+Masih di controller _**Todo.php**_ tambahkan kode berikut.
 
 ![29](https://user-images.githubusercontent.com/62331636/88667850-74f53700-d114-11ea-92a4-c1bda7c09460.PNG)
 
@@ -349,16 +349,21 @@ Ketika login berhasil masuk ke halaman todo yang membuat CRUD :
 
 ![54](https://user-images.githubusercontent.com/62331636/88667932-8cccbb00-d114-11ea-82a0-5740c7ac528c.png)
 
-Tambah data :
+**Tambah data :**
 
 ![55](https://user-images.githubusercontent.com/62331636/88667935-8dfde800-d114-11ea-9370-722ed4480676.png)
 
 ![56](https://user-images.githubusercontent.com/62331636/88667939-8e967e80-d114-11ea-9b7d-56acaa95abf8.png)
 
-Edit data :
+**Edit data :**
 
 ![57](https://user-images.githubusercontent.com/62331636/88667942-8f2f1500-d114-11ea-9bfb-3de737eca7e2.png)
 
-Hapus data :
+**Hapus data :**
 
 ![58](https://user-images.githubusercontent.com/62331636/88667944-8fc7ab80-d114-11ea-8ea1-817c9f67b81f.png)
+
+Demikian proses pengembangan aplikasi dari saya, kurang lebihnya mohon maaf. Kesempurnaan milik Allah, kesalahan milik saya.
+
+Sekian dan terima kasih
+**Wassalamu’alaikum warahmatullahi wabarakatuh**
